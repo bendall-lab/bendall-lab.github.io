@@ -118,11 +118,12 @@ Duarte2024-lg:
 Eliseev2020-jr:
   doi: 10.1016/j.meegid.2020.104277
   is_oa: true
-  kind: landing
-  pdf: https://doi.org/10.1016/j.meegid.2020.104277
+  kind: pdf
+  license: cc-by
+  pdf: https://www.biorxiv.org/content/biorxiv/early/2019/11/01/828350.full.pdf
   pmcid: PMC7293574
-  resolved: '2026-09-30'
-  source: doi
+  resolved: '2026-12-15'
+  source: unpaywall
 Fei2026-zj:
   doi: 10.3389/fonc.2026.1708501
   is_oa: true
